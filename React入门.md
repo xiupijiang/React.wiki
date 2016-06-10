@@ -40,3 +40,6 @@ className="alert-text"
 });
 # React组件的生命周期和事件处理
 1.React-Components-Lifecycle-----创建------消失
+[React基础结构](https://github.com/xiupijiang/React/blob/master/React%E5%85%A5%E9%97%A8/React%E5%9F%BA%E7%A1%80%E7%BB%93%E6%9E%84.png)
+[React-Components](https://github.com/xiupijiang/React/blob/master/React%E5%85%A5%E9%97%A8/React-Components.png)
+[Lifecycle](https://github.com/xiupijiang/React/blob/master/React%E5%85%A5%E9%97%A8/Lifecycle.png)
